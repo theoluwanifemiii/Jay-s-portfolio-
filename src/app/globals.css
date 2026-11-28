@@ -189,6 +189,19 @@ button { font: inherit; color: inherit; }
   justify-content: space-between;
   gap: 16px;
 }
+.monogram {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  background: var(--color-ink-strong);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
 .nav ul { display: flex; flex-wrap: wrap; gap: 4px; }
 .nav a {
   display: inline-flex;
@@ -616,7 +629,7 @@ button { font: inherit; color: inherit; }
 }
 @media (max-width: 767px) {
   .hero .nav { display: none; }
-  .hero__bar { justify-content: flex-end; }
+  .hero .monogram { display: inline-flex; }
 }
 
 /* ───────────── Case study pages ───────────── */

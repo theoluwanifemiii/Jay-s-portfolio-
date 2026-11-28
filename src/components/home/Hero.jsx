@@ -8,6 +8,9 @@ export default function Hero({ hero, nav, meta, ui }) {
       <div className="hero__text">
         <div className="hero__top">
           <div className="hero__bar">
+            <a className="monogram" href="#top" aria-label={meta.name}>
+              {hero.monogram}
+            </a>
             <nav className="nav" aria-label="Primary">
               <ul>
                 {nav.map((item) => (
