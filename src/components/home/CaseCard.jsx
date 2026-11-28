@@ -1,5 +1,6 @@
 import Icon from '@/components/Icon';
 import TransitionLink from '@/components/motion/TransitionLink';
+import { nameSize } from '@/lib/text';
 import MetricTile from './MetricTile';
 import CaseOverview from './CaseOverview';
 
@@ -14,7 +15,7 @@ export default function CaseCard({ item, index, total, theme, labels, linkLabel 
       </div>
 
       <div className="case__head">
-        <h3 id={`${item.id}-name`} className="case__name type-display-xl" data-split>{item.name}</h3>
+        <h3 id={`${item.id}-name`} className={`case__name type-display-xl ${nameSize(item.name)}`} data-split>{item.name}</h3>
         <p className="case__overview type-lead">{item.overview}</p>
       </div>
 

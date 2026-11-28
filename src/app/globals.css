@@ -893,3 +893,13 @@ html[data-preload] .preloader {
   .menu-overlay__foot { gap: 12px; padding-top: 20px; }
   .menu-overlay__meta a, .menu-overlay__email a, .menu-overlay__copy { min-height: 44px; }
 }
+
+/* Long project names (e.g. "ERP platform for Pharmaceutical Operations") */
+.case__name.is-long { font-size: clamp(40px, 5.6vw, 92px); letter-spacing: -0.045em; line-height: 1.2; }
+.cs-next__name.is-long { font-size: clamp(36px, 5vw, 84px); line-height: 1.2; }
+.pt__inner.is-long { font-size: clamp(32px, 6vw, 96px); line-height: 1.2; }
+@media (max-width: 767px) {
+  .case__name.is-long { font-size: clamp(30px, 9vw, 56px); }
+  .cs-next__name.is-long { font-size: clamp(30px, 9vw, 56px); }
+  .pt__inner.is-long { font-size: clamp(30px, 9vw, 56px); }
+}

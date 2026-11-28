@@ -13,6 +13,7 @@ const nextConfig = {
       // Slugs from the previous site
       { source: '/work/planpadi-:rest', destination: '/work/planpadi', permanent: true },
       { source: '/work/msc-hpms', destination: '/work/hpms', permanent: true },
+      { source: '/work/unicure', destination: '/work/erp-platform', permanent: true },
       { source: '/work/tochi-health', destination: '/#experience', permanent: true },
     ];
   },

@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import gsap from 'gsap';
+import { nameSize } from '@/lib/text';
 import { EASE_OUT, EASE_IN_OUT, prefersReducedMotion, releaseIntro } from '@/lib/motion';
 
 const TransitionContext = createContext(null);
@@ -74,7 +75,7 @@ export default function PageTransition({ children }) {
       {children}
       <div ref={panel} className="pt" aria-hidden="true">
         <span className="line-mask">
-          <span className="pt__inner type-display-lg">{label}</span>
+          <span className={`pt__inner type-display-lg ${nameSize(label)}`}>{label}</span>
         </span>
       </div>
     </TransitionContext.Provider>

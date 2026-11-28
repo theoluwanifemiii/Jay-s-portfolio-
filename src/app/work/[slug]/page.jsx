@@ -8,6 +8,7 @@ import SectionHead from '@/components/home/SectionHead';
 import Contact from '@/components/home/Contact';
 import Motion from '@/components/home/Motion';
 import TransitionLink from '@/components/motion/TransitionLink';
+import { nameSize } from '@/lib/text';
 
 export const dynamicParams = false;
 
@@ -87,7 +88,7 @@ export default async function CaseStudyPage({ params }) {
           </div>
 
           <div className="case__head">
-            <h1 className="case__name type-display-xl" data-split-intro>{item.name}</h1>
+            <h1 className={`case__name type-display-xl ${nameSize(item.name)}`} data-split-intro>{item.name}</h1>
             <p className="case__overview type-lead" data-intro>{item.overview}</p>
           </div>
 
@@ -211,7 +212,7 @@ export default async function CaseStudyPage({ params }) {
 
           <TransitionLink href={`/work/${next.id}`} label={next.name} className={`card cs-next theme-${next.theme}`} data-reveal>
             <span className="cs-next__label type-meta">{L.next} · {pad(cases.indexOf(next) + 1)} / {pad(cases.length)}</span>
-            <span className="cs-next__name type-display-lg">
+            <span className={`cs-next__name type-display-lg ${nameSize(next.name)}`}>
               {next.name} <Icon name="arrow-right" size="0.7em" strokeWidth={3} className="cs-next__arrow" />
             </span>
             <span className="cs-next__overview type-lead">{next.overview}</span>

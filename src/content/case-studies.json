@@ -1,9 +1,9 @@
 {
-  "unicure": {
+  "erp-platform": {
     "discipline": "Enterprise Platforms · Product Management · Operational Workflows",
     "role": "Product Manager",
     "overview": [
-      "Unicure ERP is an enterprise platform initiative supporting business operations across multiple workflows, including order management, finance, inventory and related administrative processes.",
+      "This ERP platform for pharmaceutical operations is an enterprise initiative supporting business operations across multiple workflows, including order management, finance, inventory and related administrative processes.",
       "My role involves translating business requirements and operational priorities into product requirements, coordinating execution across cross-functional teams and facilitating alignment between stakeholders and technical contributors."
     ],
     "problemHeading": "The problem space",

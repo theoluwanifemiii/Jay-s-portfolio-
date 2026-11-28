@@ -92,13 +92,13 @@
   },
   "work": {
     "label": "Selected work",
-    "note": "Unicure ERP and HPMS are anonymised to protect the businesses behind them.",
+    "note": "The ERP platform and HPMS are anonymised to protect the businesses behind them.",
     "statement": "Enterprise, B2B healthcare and B2B SaaS products.",
     "cases": [
       {
-        "id": "unicure",
+        "id": "erp-platform",
         "num": "01",
-        "name": "Unicure ERP",
+        "name": "ERP platform for Pharmaceutical Operations",
         "theme": "dark",
         "tags": "Enterprise Platforms · Operational Workflows",
         "overview": "An enterprise platform supporting business operations across order management, finance, inventory and related administrative processes.",
@@ -269,7 +269,7 @@
       },
       {
         "org": "Tochi Health",
-        "role": "Programme coordination",
+        "role": "Project Manager",
         "meta": "Multi regional",
         "text": "Coordinated healthcare awareness initiatives across more than five regions, reaching 500+ participants through planning, logistics and needs assessments."
       },
