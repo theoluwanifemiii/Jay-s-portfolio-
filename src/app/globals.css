@@ -752,6 +752,7 @@ html[data-preload] .preloader {
   margin: -12px 0 8px;
 }
 .cs-hero__nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.cs-hero__nav .monogram { display: inline-flex; color: inherit; }
 .cs-facts {
   display: flex;
   flex-wrap: wrap;

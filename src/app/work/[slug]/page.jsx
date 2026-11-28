@@ -72,7 +72,9 @@ export default async function CaseStudyPage({ params }) {
       <div className="page">
         <header id="top" className={`card cs-hero theme-${item.theme}`}>
           <nav className="cs-hero__nav type-meta" aria-label="Primary" data-intro>
-            <TransitionLink className="link" href="/" label={L.home}>{L.home}</TransitionLink>
+            <TransitionLink className="monogram link" href="/" label={L.home} aria-label={L.home}>
+              {content.hero.monogram}
+            </TransitionLink>
             <TransitionLink className="link with-icon" href="/#work" label={content.work.label}>
               <Icon name="arrow-left" />
               {L.back}
