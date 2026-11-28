@@ -142,10 +142,10 @@ export default function Questionnaire() {
               background: '#E6FFFA', display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: 22, marginBottom: 28,
             }}><Icon name="check" size={24} /></div>
-            <h1 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: 16 }}>
+            <h1 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.2, marginBottom: 16 }}>
               Brief received, {form.name.split(' ')[0]}.
             </h1>
-            <p style={{ fontSize: 17, color: 'var(--ink-muted)', lineHeight: 1.7, fontWeight: 300 }}>
+            <p style={{ fontSize: 17, color: 'var(--ink-muted)', lineHeight: 1.5, fontWeight: 300 }}>
               A copy of your answers is on its way to {form.email}. I’ll review everything and be in touch within 1–2 business days.
             </p>
           </div>
@@ -162,10 +162,10 @@ export default function Questionnaire() {
           <p style={{ fontSize: 12, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-faint)', marginBottom: 16 }}>
             Client Brief
           </p>
-          <h1 style={{ fontSize: 'clamp(30px, 5vw, 52px)', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: 14 }}>
+          <h1 style={{ fontSize: 'clamp(30px, 5vw, 52px)', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.2, marginBottom: 14 }}>
             Tell me about your project.
           </h1>
-          <p style={{ fontSize: 17, color: 'var(--ink-muted)', lineHeight: 1.7, fontWeight: 300, maxWidth: 520, marginBottom: 64 }}>
+          <p style={{ fontSize: 17, color: 'var(--ink-muted)', lineHeight: 1.5, fontWeight: 300, maxWidth: 520, marginBottom: 64 }}>
             Fill this in before we talk. The more detail you share, the faster I can give you a clear scope and quote.
           </p>
 
@@ -270,7 +270,7 @@ export default function Questionnaire() {
                             placeholder={q.placeholder}
                             value={answers[q.id] || ''}
                             onChange={(e) => setAnswers((a) => ({ ...a, [q.id]: e.target.value }))}
-                            style={{ ...inputStyle, resize: 'vertical', lineHeight: 1.6 }}
+                            style={{ ...inputStyle, resize: 'vertical', lineHeight: 1.5 }}
                             onFocus={(e) => (e.target.style.borderColor = 'var(--ink)')}
                             onBlur={(e) => (e.target.style.borderColor = 'var(--border)')}
                           />
