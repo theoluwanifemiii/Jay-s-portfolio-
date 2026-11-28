@@ -2,12 +2,14 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Icon from '@/components/Icon';
 
 function BriefHeader() {
   return (
     <header className="container" style={{ paddingTop: 32 }}>
-      <Link href="/" className="link" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 14, fontWeight: 500 }}>
-        ← Home
+      <Link href="/" className="link" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 14, fontWeight: 500 }}>
+        <Icon name="arrow-left" />
+        Home
       </Link>
     </header>
   );
@@ -139,7 +141,7 @@ export default function Questionnaire() {
               width: 56, height: 56, borderRadius: '50%',
               background: '#E6FFFA', display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: 22, marginBottom: 28,
-            }}>✓</div>
+            }}><Icon name="check" size={24} /></div>
             <h1 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: 16 }}>
               Brief received, {form.name.split(' ')[0]}.
             </h1>
@@ -314,7 +316,7 @@ export default function Questionnaire() {
                     fontFamily: 'inherit',
                   }}
                 >
-                  {status === 'submitting' ? 'Sending...' : 'Submit brief →'}
+                  {status === 'submitting' ? 'Sending...' : <>Submit brief <Icon name="arrow-right" /></>}
                 </button>
                 {status === 'error' && (
                   <p style={{ fontSize: 14, color: '#c0392b', marginTop: 12 }}>

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Icon from '@/components/Icon';
 import MetricTile from './MetricTile';
 import CaseOverview from './CaseOverview';
 
@@ -33,8 +34,9 @@ export default function CaseCard({ item, index, total, theme, labels, linkLabel 
             <li key={l} className="type-learning">{l}</li>
           ))}
         </ul>
-        <Link className="case__link link" href={`/work/${item.id}`} aria-label={`${linkLabel.replace(/\s*→\s*$/, '')}: ${item.name}`}>
+        <Link className="case__link link with-icon" href={`/work/${item.id}`} aria-label={`${linkLabel}: ${item.name}`}>
           {linkLabel}
+          <Icon name="arrow-right" />
         </Link>
       </div>
     </article>

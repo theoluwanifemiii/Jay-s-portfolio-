@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
+import Icon from '@/components/Icon';
 
 export default function HeroMenu({ nav, meta, labels }) {
   const [open, setOpen] = useState(false);
@@ -54,14 +55,12 @@ export default function HeroMenu({ nav, meta, labels }) {
         ref={buttonRef}
         type="button"
         className="menu__button"
-        aria-label={open ? 'Close menu' : 'Open menu'}
+        aria-label={open ? labels.close : labels.open}
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => (open ? close() : setOpen(true))}
       >
-        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-          <path d="M8 1v14M1 8h14" stroke="currentColor" strokeWidth="1.5" fill="none" />
-        </svg>
+        <Icon name={open ? 'x' : 'menu'} size={20} strokeWidth={1.75} />
       </button>
       <div
         id={panelId}
@@ -89,8 +88,9 @@ export default function HeroMenu({ nav, meta, labels }) {
           </button>
         </div>
         <span className="sr-only" aria-live="polite">{copied ? labels.copied : ''}</span>
-        <a className="menu__social link" href={meta.linkedin} target="_blank" rel="noopener noreferrer">
+        <a className="menu__social link with-icon" href={meta.linkedin} target="_blank" rel="noopener noreferrer">
           {labels.linkedin}
+          <Icon name="arrow-up-right" />
         </a>
       </div>
     </div>

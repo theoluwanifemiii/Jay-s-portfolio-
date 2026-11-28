@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import content from '@/content/home.json';
 import { cases, getCase } from '@/lib/cases';
 import MetricTile from '@/components/home/MetricTile';
+import Icon from '@/components/Icon';
 import SectionHead from '@/components/home/SectionHead';
 import Contact from '@/components/home/Contact';
 import Motion from '@/components/home/Motion';
@@ -57,8 +58,9 @@ export default async function CaseStudyPage({ params }) {
     s.live && {
       label: L.live,
       value: (
-        <a className="link" href={s.live.href} target="_blank" rel="noopener noreferrer">
+        <a className="link with-icon" href={s.live.href} target="_blank" rel="noopener noreferrer">
           {s.live.label}
+          <Icon name="arrow-up-right" />
         </a>
       ),
     },
@@ -71,7 +73,10 @@ export default async function CaseStudyPage({ params }) {
         <header id="top" className={`card cs-hero theme-${item.theme}`}>
           <nav className="cs-hero__nav type-meta" aria-label="Primary">
             <Link className="link" href="/">{L.home}</Link>
-            <Link className="link" href="/#work">{L.back}</Link>
+            <Link className="link with-icon" href="/#work">
+              <Icon name="arrow-left" />
+              {L.back}
+            </Link>
           </nav>
 
           <div className="case__top type-meta">
@@ -147,7 +152,10 @@ export default async function CaseStudyPage({ params }) {
               {s.roleIntro ? <p className="cs-work__intro">{s.roleIntro}</p> : null}
               <ul className="cs-role">
                 {s.roleItems.map((r) => (
-                  <li key={r}>{r}</li>
+                  <li key={r}>
+                  <Icon name="plus" className="bullet" strokeWidth={2.5} />
+                  {r}
+                </li>
                 ))}
               </ul>
             </div>
@@ -191,7 +199,7 @@ export default async function CaseStudyPage({ params }) {
             <ol className="cs-learn__list">
               {s.learnings.map((l) => (
                 <li key={l}>
-                  <span className="cs-learn__num" aria-hidden="true">+</span>
+                  <Icon name="plus" className="bullet cs-learn__num" strokeWidth={2.5} />
                   <p className="type-learning">{l}</p>
                 </li>
               ))}
@@ -202,7 +210,7 @@ export default async function CaseStudyPage({ params }) {
           <Link href={`/work/${next.id}`} className={`card cs-next theme-${next.theme}`} data-reveal>
             <span className="cs-next__label type-meta">{L.next} · {pad(cases.indexOf(next) + 1)} / {pad(cases.length)}</span>
             <span className="cs-next__name type-display-lg">
-              {next.name} <span aria-hidden="true">→</span>
+              {next.name} <Icon name="arrow-right" size="0.7em" strokeWidth={3} className="cs-next__arrow" />
             </span>
             <span className="cs-next__overview type-lead">{next.overview}</span>
           </Link>

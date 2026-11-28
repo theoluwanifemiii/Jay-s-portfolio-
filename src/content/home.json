@@ -18,12 +18,14 @@
     "menu": {
       "copy": "Copy",
       "copied": "Copied",
-      "linkedin": "LinkedIn ↗"
+      "linkedin": "LinkedIn",
+      "open": "Open menu",
+      "close": "Close menu"
     },
-    "caseLink": "Full case study →",
+    "caseLink": "Full case study",
     "caseStudy": {
       "home": "Jubril Osunlana",
-      "back": "← All work",
+      "back": "All work",
       "role": "Role",
       "live": "Live product",
       "overview": "Overview",
@@ -59,8 +61,9 @@
     "statement": "Years in healthcare field operations taught me where products break. Now I build them so they don't.",
     "role": "Product Manager, HealthTech & B2B SaaS. Based in Nigeria",
     "cta": {
-      "label": "Selected work ↓",
-      "href": "#work"
+      "label": "Selected work",
+      "href": "#work",
+      "icon": "arrow-down"
     },
     "image": {
       "src": "/images/jubril-arms.jpg",
@@ -365,12 +368,14 @@
     },
     "links": [
       {
-        "label": "LinkedIn ↗",
-        "href": "https://www.linkedin.com/in/jubril-osunlana/"
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/jubril-osunlana/",
+        "icon": "arrow-up-right"
       },
       {
-        "label": "Back to top ↑",
-        "href": "#top"
+        "label": "Back to top",
+        "href": "#top",
+        "icon": "arrow-up"
       }
     ]
   },

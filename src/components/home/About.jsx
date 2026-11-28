@@ -1,3 +1,5 @@
+import Icon from '@/components/Icon';
+
 export default function About({ about }) {
   return (
     <section id="about" className="card about" aria-labelledby="about-heading" data-reveal>
@@ -11,7 +13,10 @@ export default function About({ about }) {
         </div>
         <ul className="focus-list">
           {about.focus.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}>
+              <Icon name="plus" className="bullet" strokeWidth={2.5} />
+              {item}
+            </li>
           ))}
         </ul>
       </div>

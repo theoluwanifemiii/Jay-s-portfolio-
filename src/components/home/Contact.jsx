@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Icon from '@/components/Icon';
 
 export default function Contact({ contact, meta }) {
   return (
@@ -18,11 +19,12 @@ export default function Contact({ contact, meta }) {
               return (
                 <li key={l.href}>
                   <a
-                    className="link"
+                    className="link with-icon"
                     href={l.href}
                     {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                   >
                     {l.label}
+                    {l.icon ? <Icon name={l.icon} /> : null}
                   </a>
                 </li>
               );

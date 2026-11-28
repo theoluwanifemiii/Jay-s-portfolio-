@@ -23,11 +23,26 @@
     ],
     "approachHeading": "Product & delivery approach",
     "approach": [
-      { "title": "Requirement clarification", "detail": "Translate business requests and operational expectations into clear product requirements and functional workflows." },
-      { "title": "Scope definition", "detail": "Clarify what is required, what is excluded and how changes affect existing workflows and delivery dependencies." },
-      { "title": "Cross-functional alignment", "detail": "Work with engineering, design, QA and business stakeholders to align understanding, implementation and expected outcomes." },
-      { "title": "Execution & review", "detail": "Coordinate delivery discussions, review implementations, facilitate testing and support feedback resolution." },
-      { "title": "Continuous improvement", "detail": "Identify gaps, operational challenges, requirement inconsistencies and opportunities to improve workflows." }
+      {
+        "title": "Requirement clarification",
+        "detail": "Translate business requests and operational expectations into clear product requirements and functional workflows."
+      },
+      {
+        "title": "Scope definition",
+        "detail": "Clarify what is required, what is excluded and how changes affect existing workflows and delivery dependencies."
+      },
+      {
+        "title": "Cross-functional alignment",
+        "detail": "Work with engineering, design, QA and business stakeholders to align understanding, implementation and expected outcomes."
+      },
+      {
+        "title": "Execution & review",
+        "detail": "Coordinate delivery discussions, review implementations, facilitate testing and support feedback resolution."
+      },
+      {
+        "title": "Continuous improvement",
+        "detail": "Identify gaps, operational challenges, requirement inconsistencies and opportunities to improve workflows."
+      }
     ],
     "learningsHeading": "Key product management learnings",
     "learnings": [
@@ -63,11 +78,26 @@
     ],
     "approachHeading": "Product approach",
     "approach": [
-      { "title": "Understand operational needs", "detail": "Clarify business expectations, users, workflows, operational responsibilities and constraints." },
-      { "title": "Define requirements", "detail": "Translate business processes into structured requirements, workflows, rules and acceptance criteria." },
-      { "title": "Prioritise development", "detail": "Organise requirements around business value, feasibility, dependencies and delivery priorities." },
-      { "title": "Coordinate implementation", "detail": "Facilitate alignment between business stakeholders and technical contributors during execution." },
-      { "title": "Review and refine", "detail": "Evaluate delivered functionality, identify gaps and coordinate feedback to improve the product." }
+      {
+        "title": "Understand operational needs",
+        "detail": "Clarify business expectations, users, workflows, operational responsibilities and constraints."
+      },
+      {
+        "title": "Define requirements",
+        "detail": "Translate business processes into structured requirements, workflows, rules and acceptance criteria."
+      },
+      {
+        "title": "Prioritise development",
+        "detail": "Organise requirements around business value, feasibility, dependencies and delivery priorities."
+      },
+      {
+        "title": "Coordinate implementation",
+        "detail": "Facilitate alignment between business stakeholders and technical contributors during execution."
+      },
+      {
+        "title": "Review and refine",
+        "detail": "Evaluate delivered functionality, identify gaps and coordinate feedback to improve the product."
+      }
     ],
     "learningsHeading": "Key learnings",
     "learnings": [
@@ -82,7 +112,10 @@
   "planpadi": {
     "discipline": "B2B SaaS · Event Technology · Product Growth",
     "role": "Product Manager",
-    "live": { "label": "planpadi.com ↗", "href": "https://planpadi.com/" },
+    "live": {
+      "label": "planpadi.com",
+      "href": "https://planpadi.com/"
+    },
     "overview": [
       "Planpadi is an event platform designed to help organisers create, manage and promote events while allowing attendees to discover events and purchase or access tickets.",
       "The platform supports event creation, ticketing, event discovery, guest management, payments and other event-related workflows.",
@@ -107,18 +140,45 @@
     "initiativesLabel": "Product initiatives",
     "initiativesStatement": "Four areas of the platform I worked across.",
     "initiatives": [
-      { "title": "Event Creation & Management", "text": "Worked across event creation and management experiences to improve organiser workflows and platform usability." },
-      { "title": "Ticketing & Event Discovery", "text": "Supported product improvements across event discovery, ticketing and user journeys for event attendees." },
-      { "title": "Wallet & Transaction Experience", "text": "Worked on wallet-related improvements and withdrawal workflows to address user friction and transaction-related issues." },
-      { "title": "Mobile Experience", "text": "Supported improvements to mobile usability and engagement through product experience iterations." }
+      {
+        "title": "Event Creation & Management",
+        "text": "Worked across event creation and management experiences to improve organiser workflows and platform usability."
+      },
+      {
+        "title": "Ticketing & Event Discovery",
+        "text": "Supported product improvements across event discovery, ticketing and user journeys for event attendees."
+      },
+      {
+        "title": "Wallet & Transaction Experience",
+        "text": "Worked on wallet-related improvements and withdrawal workflows to address user friction and transaction-related issues."
+      },
+      {
+        "title": "Mobile Experience",
+        "text": "Supported improvements to mobile usability and engagement through product experience iterations."
+      }
     ],
     "approachHeading": "Product management approach",
     "approach": [
-      { "title": "Discovery", "detail": "Gathered user feedback, conducted interviews and identified opportunities to improve product journeys." },
-      { "title": "Prioritisation", "detail": "Used prioritisation approaches, including RICE, to evaluate opportunities and balance business value, user needs, effort and delivery constraints." },
-      { "title": "Execution", "detail": "Worked with engineering and design to translate product priorities into requirements, implementation discussions and delivery plans." },
-      { "title": "Measurement", "detail": "Supported analytics instrumentation and reviewed product performance indicators to inform product improvements." },
-      { "title": "Iteration", "detail": "Incorporated feedback, observed friction and improvement opportunities into subsequent product iterations." }
+      {
+        "title": "Discovery",
+        "detail": "Gathered user feedback, conducted interviews and identified opportunities to improve product journeys."
+      },
+      {
+        "title": "Prioritisation",
+        "detail": "Used prioritisation approaches, including RICE, to evaluate opportunities and balance business value, user needs, effort and delivery constraints."
+      },
+      {
+        "title": "Execution",
+        "detail": "Worked with engineering and design to translate product priorities into requirements, implementation discussions and delivery plans."
+      },
+      {
+        "title": "Measurement",
+        "detail": "Supported analytics instrumentation and reviewed product performance indicators to inform product improvements."
+      },
+      {
+        "title": "Iteration",
+        "detail": "Incorporated feedback, observed friction and improvement opportunities into subsequent product iterations."
+      }
     ],
     "learningsHeading": "Key learnings",
     "learnings": [
@@ -132,12 +192,42 @@
       "label": "On the ground",
       "statement": "Planpadi at live events.",
       "images": [
-        { "src": "/images/work/planpadi/checkin-desk.jpg", "alt": "Planpadi check-in desk at a live event", "width": 1400, "height": 933 },
-        { "src": "/images/work/planpadi/attendee-checkin.jpg", "alt": "Attendee being checked in at a Planpadi event", "width": 1400, "height": 933 },
-        { "src": "/images/work/planpadi/qr-ticket-signage.jpg", "alt": "QR ticket signage at an event entrance", "width": 1400, "height": 933 },
-        { "src": "/images/work/planpadi/access-tags.jpg", "alt": "Planpadi access tags laid out before an event", "width": 1400, "height": 933 },
-        { "src": "/images/work/planpadi/access-tag-wristband.jpg", "alt": "Access tag wristband on an attendee", "width": 1400, "height": 933 },
-        { "src": "/images/work/planpadi/team-closeup-1.jpg", "alt": "Planpadi event team on site", "width": 1400, "height": 933 }
+        {
+          "src": "/images/work/planpadi/checkin-desk.jpg",
+          "alt": "Planpadi check-in desk at a live event",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "src": "/images/work/planpadi/attendee-checkin.jpg",
+          "alt": "Attendee being checked in at a Planpadi event",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "src": "/images/work/planpadi/qr-ticket-signage.jpg",
+          "alt": "QR ticket signage at an event entrance",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "src": "/images/work/planpadi/access-tags.jpg",
+          "alt": "Planpadi access tags laid out before an event",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "src": "/images/work/planpadi/access-tag-wristband.jpg",
+          "alt": "Access tag wristband on an attendee",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "src": "/images/work/planpadi/team-closeup-1.jpg",
+          "alt": "Planpadi event team on site",
+          "width": 1400,
+          "height": 933
+        }
       ]
     }
   }
