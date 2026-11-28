@@ -17,4 +17,9 @@ npm-debug.log*
 .claude
 
 # Original full-resolution camera photos (optimized copies are committed instead)
-src/assets/Planpadi/_W3A*
+src/legacy/assets/Planpadi/_W3A*
+# Next.js
+.next/
+out/
+next-env.d.ts
+.vercel

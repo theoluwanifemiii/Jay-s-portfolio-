@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "name": "Jubril Osunlana",
+    "title": "Jubril Osunlana | Product Manager, HealthTech & B2B SaaS",
+    "description": "Product Manager building practical digital products across HealthTech, B2B SaaS and enterprise platforms. Based in Nigeria, open to remote.",
+    "email": "jubrilosunlana@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/jubril-osunlana/",
+    "location": "Nigeria · Open to remote"
+  },
+  "ui": {
+    "skipLink": "Skip to content",
+    "caseLabels": {
+      "challenge": "Challenge",
+      "role": "My role",
+      "approach": "Approach"
+    },
+    "approachToggle": {
+      "open": "See full approach",
+      "close": "Hide full approach"
+    },
+    "educationLabel": "Education",
+    "menu": {
+      "copy": "Copy",
+      "copied": "Copied",
+      "linkedin": "LinkedIn ↗"
+    }
+  },
+  "nav": [
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "nameLines": [
+      "Jubril",
+      "Osunlana"
+    ],
+    "statement": "Years in healthcare field operations taught me where products break. Now I build them so they don't.",
+    "role": "Product Manager, HealthTech & B2B SaaS. Based in Nigeria",
+    "cta": {
+      "label": "Selected work ↓",
+      "href": "#work"
+    },
+    "image": {
+      "src": "/images/jubril-arms.jpg",
+      "alt": "Jubril Osunlana, arms crossed, smiling"
+    }
+  },
+  "about": {
+    "heading": "About",
+    "lede": "I'm a Product Manager across healthcare technology, B2B SaaS, enterprise platforms and pharmaceutical operations.",
+    "paragraphs": [
+      "My work centres on understanding business and user problems, defining product requirements, prioritising solutions and working with cross-functional teams to ship products that improve customer experience and business operations.",
+      "My healthcare and commercial field background gives me a practical understanding of what users face beyond the screen. I enjoy complex problems, simpler workflows, aligned teams and ideas that become practical, scalable solutions."
+    ],
+    "focus": [
+      "Strategy & prioritisation",
+      "Discovery & requirements",
+      "B2B SaaS",
+      "Enterprise platforms",
+      "HealthTech",
+      "Cross-functional leadership",
+      "Delivery & execution"
+    ]
+  },
+  "work": {
+    "label": "Selected work",
+    "note": "Unicure ERP and HPMS are anonymised to protect the businesses behind them.",
+    "statement": "Enterprise, B2B healthcare and B2B SaaS products.",
+    "cases": [
+      {
+        "id": "unicure",
+        "num": "01",
+        "name": "Unicure ERP",
+        "theme": "dark",
+        "tags": "Enterprise Platforms · Operational Workflows",
+        "overview": "An enterprise platform supporting business operations across order management, finance, inventory and related administrative processes.",
+        "challenge": "Enterprise systems ask different teams and operational users to work inside connected workflows. A change to one process can ripple into permissions, responsibilities and transaction handling. The job is turning those needs into clear, implementable requirements while keeping every stakeholder aligned.",
+        "role": [
+          "Product planning and requirement definition",
+          "PRD development and workflow documentation",
+          "Scope definition and prioritisation",
+          "Coordination across engineering, design and QA",
+          "Delivery reviews, testing and UAT coordination",
+          "Managing requirement changes and dependencies"
+        ],
+        "approach": [
+          {
+            "title": "Requirement clarification",
+            "detail": "Translate business requests and operational expectations into clear product requirements and functional workflows."
+          },
+          {
+            "title": "Scope definition",
+            "detail": "Clarify what is required, what is excluded and how changes affect existing workflows and delivery dependencies."
+          },
+          {
+            "title": "Cross-functional alignment",
+            "detail": "Work with engineering, design, QA and business stakeholders to align understanding, implementation and expected outcomes."
+          },
+          {
+            "title": "Execution and review",
+            "detail": "Coordinate delivery discussions, review implementations, facilitate testing and support feedback resolution."
+          },
+          {
+            "title": "Continuous improvement",
+            "detail": "Identify gaps, operational challenges, requirement inconsistencies and opportunities to improve workflows."
+          }
+        ],
+        "learnings": [
+          "Enterprise decisions must respect process dependencies, access control and operational realities.",
+          "Requirements should guide implementation yet flex for legitimate business change.",
+          "Delivery needs visible ownership, not simply task follow-up.",
+          "Stakeholder alignment matters as much as documentation."
+        ],
+        "metrics": []
+      },
+      {
+        "id": "hpms",
+        "num": "02",
+        "name": "HPMS",
+        "theme": "accent",
+        "tags": "Hierarchical Promotion Management System · B2B Healthcare",
+        "overview": "A hierarchical promotion management system supporting structured promotion management inside a pharmaceutical B2B business.",
+        "challenge": "Hierarchies, operational responsibilities, users and permissions get hard to manage when a system lacks clearly defined workflows. The challenge is a product that supports structured processes, clear responsibilities and manageable day to day operations.",
+        "role": [
+          "Product requirements and feature definition",
+          "Workflow documentation and business process translation",
+          "Scope management and prioritisation",
+          "Stakeholder alignment and requirement clarification",
+          "Coordination of engineering, design and QA",
+          "Product reviews and testing"
+        ],
+        "approach": [
+          {
+            "title": "Understand operational needs",
+            "detail": "Clarify business expectations, users, workflows, operational responsibilities and constraints."
+          },
+          {
+            "title": "Define requirements",
+            "detail": "Translate business processes into structured requirements, workflows, rules and acceptance criteria."
+          },
+          {
+            "title": "Prioritise development",
+            "detail": "Organise requirements around business value, feasibility, dependencies and delivery priorities."
+          },
+          {
+            "title": "Coordinate implementation",
+            "detail": "Facilitate alignment between business stakeholders and technical contributors during execution."
+          },
+          {
+            "title": "Review and refine",
+            "detail": "Evaluate delivered functionality, identify gaps and coordinate feedback to improve the product."
+          }
+        ],
+        "learnings": [
+          "Hierarchical systems need carefully defined roles, responsibilities and permissions.",
+          "Process complexity should not become product complexity.",
+          "Requirements must account for business rules and real operational behaviour.",
+          "Early cross-functional alignment prevents avoidable rework."
+        ],
+        "metrics": []
+      },
+      {
+        "id": "planpadi",
+        "num": "03",
+        "name": "Planpadi",
+        "theme": "light",
+        "tags": "B2B SaaS · Event Technology · Product Growth",
+        "overview": "An event platform helping organisers create, manage and promote events while attendees discover events and buy or access tickets.",
+        "challenge": "Friction anywhere across discovery, registration, ticketing and event management hurts activation, transaction completion and trust. The opportunity was to remove that friction from the critical journeys and strengthen the whole platform experience.",
+        "role": [
+          "Led product discovery and prioritisation",
+          "Defined requirements and delivery priorities",
+          "Coordinated distributed product development",
+          "Ran user interviews and folded in feedback",
+          "Supported analytics instrumentation",
+          "Facilitated sprint planning and reviews"
+        ],
+        "approach": [
+          {
+            "title": "Discovery",
+            "detail": "Gathered user feedback, conducted interviews and identified opportunities to improve product journeys."
+          },
+          {
+            "title": "Prioritisation with RICE",
+            "detail": "Evaluated opportunities with RICE, balancing business value, user needs, effort and delivery constraints."
+          },
+          {
+            "title": "Execution",
+            "detail": "Worked with engineering and design to translate priorities into requirements, implementation discussions and delivery plans."
+          },
+          {
+            "title": "Measurement",
+            "detail": "Supported analytics instrumentation and reviewed performance indicators to inform improvements."
+          },
+          {
+            "title": "Iteration",
+            "detail": "Folded feedback, observed friction and improvement opportunities into subsequent iterations."
+          }
+        ],
+        "learnings": [
+          "Improve the entire customer journey, not isolated features.",
+          "Prioritisation is essential when capacity is constrained.",
+          "Metrics should inform decisions, not decorate them.",
+          "Customer feedback and analytics complement each other."
+        ],
+        "metrics": [
+          {
+            "value": "60%",
+            "label": "Improvement in activation and completion",
+            "theme": "dark"
+          },
+          {
+            "value": "44→78%",
+            "label": "Mobile engagement",
+            "theme": "accent"
+          },
+          {
+            "value": "70%",
+            "label": "Fewer failed wallet withdrawals",
+            "theme": "grey"
+          }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Experience",
+    "intro": "Programme delivery and healthcare commercial roles. The field work behind the product thinking.",
+    "items": [
+      {
+        "org": "Colexa",
+        "role": "Medical Representative",
+        "meta": "Jan 2025 to Oct 2025",
+        "text": "Supported regional expansion in Ondo through product demonstrations, customer education, repeat orders and market insight."
+      },
+      {
+        "org": "Fidson Healthcare",
+        "role": "Medical Representative",
+        "meta": "Aug 2022 to Jan 2025",
+        "text": "Engaged 80+ healthcare customers weekly. Contributed to roughly 40% year on year revenue growth with 65% conversion performance."
+      },
+      {
+        "org": "Tochi Health",
+        "role": "Programme coordination",
+        "meta": "Multi regional",
+        "text": "Coordinated healthcare awareness initiatives across more than five regions, reaching 500+ participants through planning, logistics and needs assessments."
+      },
+      {
+        "org": "PPFN",
+        "role": "Assistant Project Manager",
+        "meta": "Planned Parenthood Federation of Nigeria",
+        "text": "Supported training for 300+ community health workers, campaigns reaching 500+ participants, field data collection and reporting."
+      },
+      {
+        "org": "Drugstoc",
+        "role": "Medical Representative",
+        "meta": "Sep 2017 to Apr 2018",
+        "text": "Digital first commercial work with pharmacies, hospitals and healthcare professionals. Maintained about 95% customer retention."
+      }
+    ]
+  },
+  "principles": {
+    "label": "Principles",
+    "statement": "Six principles behind every product call.",
+    "items": [
+      {
+        "title": "Start with the problem",
+        "text": "Understand the problem, the users affected and the business context before committing to solutions.",
+        "theme": "light"
+      },
+      {
+        "title": "Outcomes over activity",
+        "text": "Shipping matters, but success is whether the product creates meaningful value for users and the business.",
+        "theme": "light"
+      },
+      {
+        "title": "Simplify complexity",
+        "text": "Translate complex business processes into understandable workflows and practical experiences.",
+        "theme": "dark"
+      },
+      {
+        "title": "Collaborate, but own decisions",
+        "text": "Product management needs accountability, clear decisions, trade-offs and visible ownership.",
+        "theme": "light"
+      },
+      {
+        "title": "Build with feedback",
+        "text": "Customer feedback, data, stakeholder insight and implementation lessons keep informing the product.",
+        "theme": "accent"
+      },
+      {
+        "title": "Make delivery visible",
+        "text": "Clarity on priorities, progress, dependencies, risks, decisions and ownership.",
+        "theme": "light"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "group": "Product",
+      "items": "Strategy & roadmapping, discovery, PRDs, prioritisation, lifecycle management, customer insight, analytics & KPIs"
+    },
+    {
+      "group": "Delivery",
+      "items": "Agile delivery, sprint planning, stakeholder alignment, scope management, risk & dependency management, testing & UAT"
+    },
+    {
+      "group": "Domain",
+      "items": "HealthTech, pharmaceutical operations, B2B SaaS, enterprise platforms, healthcare commercial operations, process improvement"
+    },
+    {
+      "group": "Tools",
+      "items": "Figma, Mixpanel, Google Analytics, Notion, ClickUp, GitHub, basic SQL"
+    }
+  ],
+  "education": [
+    {
+      "title": "B.Sc. Zoology",
+      "school": "Bayero University Kano"
+    },
+    {
+      "title": "Product Management Certification",
+      "school": "ProductDive"
+    },
+    {
+      "title": "Leadership & Management in Health",
+      "school": "University of Washington"
+    },
+    {
+      "title": "Introduction to Epidemiology",
+      "school": "University of Washington"
+    }
+  ],
+  "contact": {
+    "headingLines": [
+      "Let's work",
+      "together"
+    ],
+    "text": "Growing toward product leadership. Open to Product Management roles in HealthTech, B2B SaaS and enterprise technology.",
+    "image": {
+      "src": "/images/jubril-smile.jpg",
+      "alt": "Jubril Osunlana smiling"
+    },
+    "links": [
+      {
+        "label": "LinkedIn ↗",
+        "href": "https://www.linkedin.com/in/jubril-osunlana/"
+      },
+      {
+        "label": "Back to top ↑",
+        "href": "#top"
+      }
+    ]
+  },
+  "footer": {
+    "left": "© 2026 Jubril Osunlana",
+    "right": "Nigeria · Open to remote"
+  }
+}
