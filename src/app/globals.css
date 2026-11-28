@@ -581,10 +581,22 @@ button { font: inherit; color: inherit; }
   .skills,
   .experience__row { grid-template-columns: 1fr; }
   .case__learnings { flex-basis: 100%; }
-  .metric { min-height: 160px; }
-  .principle { min-height: 0; padding: 24px; }
+  /* Homepage case cards: the detail lives on /work/[id], so phones get the summary only */
+  .case .case__grid,
+  .case .case__learnings { display: none; }
+  .case .case__foot { padding-top: 20px; }
+  .metrics { gap: 8px; }
+  .metric { min-height: 0; padding: 20px; }
+  .metric__value { font-size: 52px; }
+  .metric__label { margin-top: 6px; font-size: 14px; }
+  .principles { gap: 8px; }
+  .principle { min-height: 0; padding: 20px; gap: 16px; }
+  .principle__num { font-size: 44px; }
+  .principle .type-title { font-size: 20px; }
+  .experience { gap: 24px; }
+  .experience__row { padding: 18px 0; gap: 6px; }
   .contact__heading { font-size: clamp(52px, 15vw, 136px); }
-  .contact__panel { min-height: 520px; }
+  .contact__panel { min-height: 0; gap: 40px; }
 }
 
 /* ───────────── Case study pages ───────────── */
@@ -695,7 +707,9 @@ button { font: inherit; color: inherit; }
 
 @media (max-width: 767px) {
   .cs-hero { gap: 32px; }
-  .cs-tiles, .gallery, .cs-learn__list { grid-template-columns: 1fr; }
+  .cs-tiles, .cs-learn__list { grid-template-columns: 1fr; }
+  .cs-tiles { gap: 8px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .cs-next { min-height: 0; }
   .cs-next__name { font-size: clamp(48px, 14vw, 136px); }
 }
