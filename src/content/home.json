@@ -20,7 +20,8 @@
       "copied": "Copied",
       "linkedin": "LinkedIn",
       "open": "Open menu",
-      "close": "Close menu"
+      "close": "Close menu",
+      "label": "Menu"
     },
     "caseLink": "Full case study",
     "caseStudy": {
@@ -33,7 +34,8 @@
       "outcomes": "Measurable outcomes",
       "next": "Next case study",
       "metaTitleSuffix": "Case study"
-    }
+    },
+    "preloaderCaption": "Product Manager · HealthTech & B2B SaaS"
   },
   "nav": [
     {

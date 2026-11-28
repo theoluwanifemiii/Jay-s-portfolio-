@@ -1,5 +1,5 @@
-import Link from 'next/link';
 import Icon from '@/components/Icon';
+import TransitionLink from '@/components/motion/TransitionLink';
 import MetricTile from './MetricTile';
 import CaseOverview from './CaseOverview';
 
@@ -14,7 +14,7 @@ export default function CaseCard({ item, index, total, theme, labels, linkLabel 
       </div>
 
       <div className="case__head">
-        <h3 id={`${item.id}-name`} className="case__name type-display-xl">{item.name}</h3>
+        <h3 id={`${item.id}-name`} className="case__name type-display-xl" data-split>{item.name}</h3>
         <p className="case__overview type-lead">{item.overview}</p>
       </div>
 
@@ -34,10 +34,10 @@ export default function CaseCard({ item, index, total, theme, labels, linkLabel 
             <li key={l} className="type-learning">{l}</li>
           ))}
         </ul>
-        <Link className="case__link link with-icon" href={`/work/${item.id}`} aria-label={`${linkLabel}: ${item.name}`}>
+        <TransitionLink className="case__link link with-icon" href={`/work/${item.id}`} label={item.name} aria-label={`${linkLabel}: ${item.name}`}>
           {linkLabel}
-          <Icon name="arrow-right" />
-        </Link>
+          <Icon name="arrow-right" className="nudge" />
+        </TransitionLink>
       </div>
     </article>
   );

@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import content from '@/content/home.json';
 import { cases, getCase } from '@/lib/cases';
@@ -8,6 +7,7 @@ import Icon from '@/components/Icon';
 import SectionHead from '@/components/home/SectionHead';
 import Contact from '@/components/home/Contact';
 import Motion from '@/components/home/Motion';
+import TransitionLink from '@/components/motion/TransitionLink';
 
 export const dynamicParams = false;
 
@@ -71,26 +71,26 @@ export default async function CaseStudyPage({ params }) {
       <a className="skip-link" href="#content">{ui.skipLink}</a>
       <div className="page">
         <header id="top" className={`card cs-hero theme-${item.theme}`}>
-          <nav className="cs-hero__nav type-meta" aria-label="Primary">
-            <Link className="link" href="/">{L.home}</Link>
-            <Link className="link with-icon" href="/#work">
+          <nav className="cs-hero__nav type-meta" aria-label="Primary" data-intro>
+            <TransitionLink className="link" href="/" label={L.home}>{L.home}</TransitionLink>
+            <TransitionLink className="link with-icon" href="/#work" label={content.work.label}>
               <Icon name="arrow-left" />
               {L.back}
-            </Link>
+            </TransitionLink>
           </nav>
 
-          <div className="case__top type-meta">
+          <div className="case__top type-meta" data-intro>
             <span>{pad(index + 1)} / {pad(cases.length)}</span>
             <span>{s.discipline || item.tags}</span>
           </div>
 
           <div className="case__head">
-            <h1 className="case__name type-display-xl">{item.name}</h1>
-            <p className="case__overview type-lead">{item.overview}</p>
+            <h1 className="case__name type-display-xl" data-split-intro>{item.name}</h1>
+            <p className="case__overview type-lead" data-intro>{item.overview}</p>
           </div>
 
           {facts.length ? (
-            <dl className="cs-facts">
+            <dl className="cs-facts" data-intro>
               {facts.map((f) => (
                 <div key={f.label}>
                   <dt className="type-label">{f.label}</dt>
@@ -113,18 +113,18 @@ export default async function CaseStudyPage({ params }) {
             </section>
           ) : null}
 
-          <section className="card cs-split" aria-labelledby="overview-heading" data-reveal>
-            <h2 id="overview-heading" className="type-display-md">{L.overview}</h2>
+          <section className="card cs-split" aria-labelledby="overview-heading">
+            <h2 id="overview-heading" className="type-display-md" data-split>{L.overview}</h2>
             <div className="cs-split__body">
-              <p className="type-lede">{s.overview[0]}</p>
+              <p className="type-lede" data-split>{s.overview[0]}</p>
               {s.overview.length > 1 ? <Prose paragraphs={s.overview.slice(1)} /> : null}
             </div>
           </section>
 
           <section className={`card cs-split theme-${item.theme === 'light' ? 'dark' : item.theme}`} aria-labelledby="problem-heading" data-reveal>
-            <h2 id="problem-heading" className="cs-split__heading type-org">{s.problemHeading}</h2>
+            <h2 id="problem-heading" className="cs-split__heading type-org" data-split>{s.problemHeading}</h2>
             <div className="cs-split__body">
-              <p className="type-lede">{s.problem[0]}</p>
+              <p className="type-lede" data-split>{s.problem[0]}</p>
               {s.problem.length > 1 ? <Prose paragraphs={s.problem.slice(1)} /> : null}
             </div>
           </section>
@@ -150,7 +150,7 @@ export default async function CaseStudyPage({ params }) {
             <div className="cs-work__col">
               <h2 className="type-label">{L.myRole}</h2>
               {s.roleIntro ? <p className="cs-work__intro">{s.roleIntro}</p> : null}
-              <ul className="cs-role">
+              <ul className="cs-role" data-stagger>
                 {s.roleItems.map((r) => (
                   <li key={r}>
                   <Icon name="plus" className="bullet" strokeWidth={2.5} />
@@ -161,7 +161,7 @@ export default async function CaseStudyPage({ params }) {
             </div>
             <div className="cs-work__col">
               <h2 className="type-label">{s.approachHeading}</h2>
-              <ol className="cs-steps">
+              <ol className="cs-steps" data-stagger>
                 {s.approach.map((step, i) => (
                   <li key={step.title}>
                     <span className="cs-steps__num" aria-hidden="true">{pad(i + 1)}</span>
@@ -194,9 +194,9 @@ export default async function CaseStudyPage({ params }) {
             </section>
           ) : null}
 
-          <section className="card cs-learn" aria-labelledby="learnings-heading" data-reveal>
-            <h2 id="learnings-heading" className="type-display-md">{s.learningsHeading}</h2>
-            <ol className="cs-learn__list">
+          <section className="card cs-learn" aria-labelledby="learnings-heading">
+            <h2 id="learnings-heading" className="type-display-md" data-split>{s.learningsHeading}</h2>
+            <ol className="cs-learn__list" data-stagger>
               {s.learnings.map((l) => (
                 <li key={l}>
                   <Icon name="plus" className="bullet cs-learn__num" strokeWidth={2.5} />
@@ -207,13 +207,13 @@ export default async function CaseStudyPage({ params }) {
             {s.note ? <p className="cs-note">{s.note}</p> : null}
           </section>
 
-          <Link href={`/work/${next.id}`} className={`card cs-next theme-${next.theme}`} data-reveal>
+          <TransitionLink href={`/work/${next.id}`} label={next.name} className={`card cs-next theme-${next.theme}`} data-reveal>
             <span className="cs-next__label type-meta">{L.next} · {pad(cases.indexOf(next) + 1)} / {pad(cases.length)}</span>
             <span className="cs-next__name type-display-lg">
               {next.name} <Icon name="arrow-right" size="0.7em" strokeWidth={3} className="cs-next__arrow" />
             </span>
             <span className="cs-next__overview type-lead">{next.overview}</span>
-          </Link>
+          </TransitionLink>
 
           <Contact contact={contact} meta={meta} />
         </main>

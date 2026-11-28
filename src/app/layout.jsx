@@ -1,5 +1,7 @@
 import { Inter_Tight } from 'next/font/google';
 import content from '@/content/home.json';
+import Preloader from '@/components/motion/Preloader';
+import PageTransition from '@/components/motion/PageTransition';
 import './globals.css';
 
 const interTight = Inter_Tight({
@@ -10,6 +12,8 @@ const interTight = Inter_Tight({
 });
 
 const { meta, hero } = content;
+
+const BOOT_SCRIPT = `(function(){var h=document.documentElement;h.classList.add('js');try{if(!sessionStorage.getItem('jo-preloaded')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){h.dataset.preload='1';h.dataset.cover='on';}}catch(e){}})();`;
 
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
@@ -39,10 +43,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={interTight.variable} suppressHydrationWarning>
       <head>
-        {/* Lets CSS hide hero elements before GSAP runs, only when JS is on. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* Runs before first paint: lets CSS pre-hide animated elements, and shows the
+            preloader once per browser session (never with reduced motion). */}
+        <script dangerouslySetInnerHTML={{ __html: BOOT_SCRIPT }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <PageTransition>{children}</PageTransition>
+        <Preloader lines={hero.nameLines} caption={content.ui.preloaderCaption} />
+      </body>
     </html>
   );
 }

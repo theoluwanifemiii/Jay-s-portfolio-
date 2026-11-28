@@ -7,7 +7,7 @@ export default function Hero({ hero, nav, meta, ui }) {
     <header id="top" className="card hero">
       <div className="hero__text">
         <div className="hero__top">
-          <div className="hero__bar">
+          <div className="hero__bar" data-intro>
             <a className="monogram" href="#top" aria-label={meta.name}>
               {hero.monogram}
             </a>
@@ -20,17 +20,19 @@ export default function Hero({ hero, nav, meta, ui }) {
                 ))}
               </ul>
             </nav>
-            <HeroMenu nav={nav} meta={meta} labels={ui.menu} />
+            <HeroMenu nav={nav} meta={meta} labels={ui.menu} monogram={hero.monogram} />
           </div>
           <h1 className="hero__name type-display-lg">
             {hero.nameLines.map((line) => (
-              <span key={line} data-hero-line>{line}</span>
+              <span key={line} className="line-mask">
+                <span className="line-inner" data-hero-line>{line}</span>
+              </span>
             ))}
           </h1>
         </div>
         <div className="hero__bottom">
-          <p className="hero__statement type-lead">{hero.statement}</p>
-          <div className="hero__meta">
+          <p className="hero__statement type-lead" data-intro>{hero.statement}</p>
+          <div className="hero__meta" data-intro>
             <p>{hero.role}</p>
             <a className="hero__cta link with-icon" href={hero.cta.href}>
               {hero.cta.label}
@@ -39,7 +41,7 @@ export default function Hero({ hero, nav, meta, ui }) {
           </div>
         </div>
       </div>
-      <div className="hero__media">
+      <div className="hero__media" data-parallax>
         <Image
           src={hero.image.src}
           alt={hero.image.alt}
