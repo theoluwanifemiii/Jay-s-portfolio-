@@ -32,7 +32,7 @@ export default function Home() {
                 total={work.cases.length}
                 theme={item.theme || CASE_THEMES[i % CASE_THEMES.length]}
                 labels={ui.caseLabels}
-                toggle={ui.approachToggle}
+                linkLabel={ui.caseLink}
               />
             ))}
           </section>

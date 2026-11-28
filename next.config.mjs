@@ -10,7 +10,10 @@ const nextConfig = {
       { source: '/experience', destination: '/#experience', permanent: true },
       { source: '/contact', destination: '/#contact', permanent: true },
       { source: '/work', destination: '/#work', permanent: true },
-      { source: '/work/:slug', destination: '/#work', permanent: true },
+      // Slugs from the previous site
+      { source: '/work/planpadi-:rest', destination: '/work/planpadi', permanent: true },
+      { source: '/work/msc-hpms', destination: '/work/hpms', permanent: true },
+      { source: '/work/tochi-health', destination: '/#experience', permanent: true },
     ];
   },
 };

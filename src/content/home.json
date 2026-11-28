@@ -14,15 +14,23 @@
       "role": "My role",
       "approach": "Approach"
     },
-    "approachToggle": {
-      "open": "See full approach",
-      "close": "Hide full approach"
-    },
     "educationLabel": "Education",
     "menu": {
       "copy": "Copy",
       "copied": "Copied",
       "linkedin": "LinkedIn ↗"
+    },
+    "caseLink": "Full case study →",
+    "caseStudy": {
+      "home": "Jubril Osunlana",
+      "back": "← All work",
+      "role": "Role",
+      "live": "Live product",
+      "overview": "Overview",
+      "myRole": "My role",
+      "outcomes": "Measurable outcomes",
+      "next": "Next case study",
+      "metaTitleSuffix": "Case study"
     }
   },
   "nav": [
