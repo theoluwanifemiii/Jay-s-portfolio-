@@ -37,7 +37,7 @@ export default function Home() {
             ))}
           </section>
 
-          <Experience experience={experience} />
+          <Experience experience={experience} ui={ui} />
           <Principles principles={principles} />
           <Skills skills={skills} education={education} educationLabel={ui.educationLabel} />
           <Contact contact={contact} meta={meta} />

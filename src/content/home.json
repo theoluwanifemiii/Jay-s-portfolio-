@@ -35,7 +35,10 @@
       "next": "Next case study",
       "metaTitleSuffix": "Case study"
     },
-    "preloaderCaption": "Product Manager · HealthTech & B2B SaaS"
+    "preloaderCaption": "Product Manager · HealthTech & B2B SaaS",
+    "experience": {
+      "caseLink": "Full case study"
+    }
   },
   "nav": [
     {
@@ -253,37 +256,53 @@
   },
   "experience": {
     "heading": "Experience",
-    "intro": "Programme delivery and healthcare commercial roles. The field work behind the product thinking.",
-    "items": [
+    "intro": "Product, project and healthcare commercial work. The field experience behind the product thinking.",
+    "groups": [
       {
-        "org": "Colexa",
-        "role": "Medical Representative",
-        "meta": "Jan 2025 to Oct 2025",
-        "text": "Supported regional expansion in Ondo through product demonstrations, customer education, repeat orders and market insight."
+        "label": "Product management",
+        "kind": "cases"
       },
       {
-        "org": "Fidson Healthcare",
-        "role": "Medical Representative",
-        "meta": "Aug 2022 to Jan 2025",
-        "text": "Engaged 80+ healthcare customers weekly. Contributed to roughly 40% year on year revenue growth with 65% conversion performance."
+        "label": "Project & programme management",
+        "description": "Planning, coordination and delivery that complement my product practice.",
+        "items": [
+          {
+            "org": "Tochi Health",
+            "role": "Project Manager",
+            "meta": "Multi regional",
+            "text": "Coordinated healthcare awareness initiatives across more than five regions, reaching 500+ participants through planning, logistics and needs assessments."
+          },
+          {
+            "org": "PPFN",
+            "role": "Assistant Project Manager",
+            "meta": "Planned Parenthood Federation of Nigeria",
+            "text": "Supported training for 300+ community health workers, campaigns reaching 500+ participants, field data collection and reporting."
+          }
+        ]
       },
       {
-        "org": "Tochi Health",
-        "role": "Project Manager",
-        "meta": "Multi regional",
-        "text": "Coordinated healthcare awareness initiatives across more than five regions, reaching 500+ participants through planning, logistics and needs assessments."
-      },
-      {
-        "org": "PPFN",
-        "role": "Assistant Project Manager",
-        "meta": "Planned Parenthood Federation of Nigeria",
-        "text": "Supported training for 300+ community health workers, campaigns reaching 500+ participants, field data collection and reporting."
-      },
-      {
-        "org": "Drugstoc",
-        "role": "Medical Representative",
-        "meta": "Sep 2017 to Apr 2018",
-        "text": "Digital first commercial work with pharmacies, hospitals and healthcare professionals. Maintained about 95% customer retention."
+        "label": "Commercial & healthcare",
+        "description": "Customer engagement, market understanding and relationship management.",
+        "items": [
+          {
+            "org": "Colexa",
+            "role": "Medical Representative",
+            "meta": "Jan 2025 to Oct 2025",
+            "text": "Supported regional expansion in Ondo through product demonstrations, customer education, repeat orders and market insight."
+          },
+          {
+            "org": "Fidson Healthcare",
+            "role": "Medical Representative",
+            "meta": "Aug 2022 to Jan 2025",
+            "text": "Engaged 80+ healthcare customers weekly. Contributed to roughly 40% year on year revenue growth with 65% conversion performance."
+          },
+          {
+            "org": "Drugstoc",
+            "role": "Medical Representative",
+            "meta": "Sep 2017 to Apr 2018",
+            "text": "Digital first commercial work with pharmacies, hospitals and healthcare professionals. Maintained about 95% customer retention."
+          }
+        ]
       }
     ]
   },
