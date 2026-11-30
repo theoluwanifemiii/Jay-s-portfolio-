@@ -260,7 +260,25 @@
     "groups": [
       {
         "label": "Product management",
-        "kind": "cases"
+        "items": [
+          {
+            "org": "Planpadi",
+            "role": "Product Manager",
+            "meta": "B2B SaaS · Event Technology · Product Growth",
+            "cases": [
+              "planpadi"
+            ]
+          },
+          {
+            "org": "Medicare Supply Chain",
+            "role": "Product Manager",
+            "meta": "Enterprise Platforms · B2B Healthcare",
+            "cases": [
+              "erp-platform",
+              "hpms"
+            ]
+          }
+        ]
       },
       {
         "label": "Project & programme management",

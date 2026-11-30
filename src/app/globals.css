@@ -917,9 +917,10 @@ html[data-preload] .preloader {
 }
 .exp-group__head h3 { color: var(--color-accent); }
 .exp-group__desc { max-width: 420px; font-size: 15px; line-height: 1.5; color: var(--color-text-muted); }
-.experience__org.is-long { font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.035em; line-height: 1.2; }
-.experience__link { min-height: 44px; font-size: 15px; font-weight: 600; }
-.exp-group li:last-child { border-bottom: 1px solid var(--color-line); }
+.experience__links { display: flex; flex-direction: column; }
+.experience__link { display: block; padding: 12px 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.experience__link .icon { display: inline-block; margin-left: 6px; vertical-align: -0.15em; }
+.exp-group > ul > li:last-child { border-bottom: 1px solid var(--color-line); }
 @media (max-width: 767px) {
   .experience { gap: 40px; }
   .exp-group__head { flex-direction: column; gap: 8px; }
@@ -933,3 +934,5 @@ html[data-preload] .preloader {
   .exp-group__head h3 { grid-column: 1 / 3; }
   .exp-group__desc { grid-column: 3; max-width: none; }
 }
+
+.nowrap { white-space: nowrap; }
