@@ -139,7 +139,7 @@ export default function Questionnaire() {
           <div className="container" style={{ maxWidth: 600 }}>
             <div style={{
               width: 56, height: 56, borderRadius: '50%',
-              background: '#E6FFFA', display: 'flex', alignItems: 'center', justifyContent: 'center',
+              background: '#efefec', display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: 22, marginBottom: 28,
             }}><Icon name="check" size={24} /></div>
             <h1 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 700, letterSpacing: '-0.02em', lineHeight: 1.2, marginBottom: 16 }}>
