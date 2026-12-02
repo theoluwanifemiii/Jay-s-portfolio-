@@ -259,16 +259,8 @@
     "intro": "Product, project and healthcare commercial work. The field experience behind the product thinking.",
     "groups": [
       {
-        "label": "Product management",
+        "label": "Product Management",
         "items": [
-          {
-            "org": "Planpadi",
-            "role": "Product Manager",
-            "meta": "B2B SaaS · Event Technology · Product Growth",
-            "cases": [
-              "planpadi"
-            ]
-          },
           {
             "org": "Medicare Supply Chain",
             "role": "Product Manager",
@@ -277,29 +269,19 @@
               "erp-platform",
               "hpms"
             ]
-          }
-        ]
-      },
-      {
-        "label": "Project & programme management",
-        "description": "Planning, coordination and delivery that complement my product practice.",
-        "items": [
-          {
-            "org": "Tochi Health",
-            "role": "Project Manager",
-            "meta": "Multi regional",
-            "text": "Coordinated healthcare awareness initiatives across more than five regions, reaching 500+ participants through planning, logistics and needs assessments."
           },
           {
-            "org": "PPFN",
-            "role": "Assistant Project Manager",
-            "meta": "Planned Parenthood Federation of Nigeria",
-            "text": "Supported training for 300+ community health workers, campaigns reaching 500+ participants, field data collection and reporting."
+            "org": "Planpadi",
+            "role": "Product Manager",
+            "meta": "B2B SaaS · Event Technology · Product Growth",
+            "cases": [
+              "planpadi"
+            ]
           }
         ]
       },
       {
-        "label": "Commercial & healthcare",
+        "label": "Commercial & Healthcare",
         "description": "Customer engagement, market understanding and relationship management.",
         "items": [
           {
@@ -319,6 +301,24 @@
             "role": "Medical Representative",
             "meta": "Sep 2017 to Apr 2018",
             "text": "Digital first commercial work with pharmacies, hospitals and healthcare professionals. Maintained about 95% customer retention."
+          }
+        ]
+      },
+      {
+        "label": "Project & Programme Management",
+        "description": "Planning, coordination and delivery that complement my product practice.",
+        "items": [
+          {
+            "org": "Tochi Health",
+            "role": "Project Manager",
+            "meta": "Multi regional",
+            "text": "Coordinated healthcare awareness initiatives across more than five regions, reaching 500+ participants through planning, logistics and needs assessments."
+          },
+          {
+            "org": "PPFN",
+            "role": "Assistant Project Manager",
+            "meta": "Planned Parenthood Federation of Nigeria",
+            "text": "Supported training for 300+ community health workers, campaigns reaching 500+ participants, field data collection and reporting."
           }
         ]
       }
