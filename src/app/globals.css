@@ -499,10 +499,10 @@ button { font: inherit; color: inherit; }
 .contact__media {
   position: relative;
   min-height: 720px;
-  background: var(--color-image-placeholder);
+  background: var(--color-image-backdrop);
   border-left: 1px solid #ececec;
 }
-.contact__media img { object-fit: cover; object-position: 50% 62%; }
+.contact__media img { object-fit: cover; object-position: 50% 35%; }
 
 /* ───────────── Footer ───────────── */
 .footer {
