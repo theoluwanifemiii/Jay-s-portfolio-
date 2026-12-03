@@ -47,7 +47,7 @@ export default function Hero({ hero, nav, meta, ui }) {
           alt={hero.image.alt}
           fill
           priority
-          quality={92}
+          unoptimized
           sizes="(max-width: 899px) 100vw, 48vw"
           data-hero-photo
         />
