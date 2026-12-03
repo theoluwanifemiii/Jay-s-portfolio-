@@ -2,6 +2,7 @@
 const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
+    qualities: [75, 92],
   },
   // Old multi-page routes now live as sections on the one-page homepage.
   async redirects() {

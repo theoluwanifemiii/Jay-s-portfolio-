@@ -41,6 +41,7 @@ export default function Contact({ contact, meta }) {
           alt={contact.image.alt}
           fill
           loading="lazy"
+          quality={92}
           sizes="(max-width: 899px) 100vw, 45vw"
         />
       </div>
