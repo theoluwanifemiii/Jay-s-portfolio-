@@ -36,7 +36,7 @@ export const metadata = {
     title: meta.title,
     description: meta.description,
     siteName: meta.name,
-    images: [{ url: hero.image.src, width: 1197, height: 1400, alt: hero.image.alt }],
+    images: [{ url: hero.image.src, width: hero.image.width, height: hero.image.height, alt: hero.image.alt }],
   },
   twitter: {
     card: 'summary_large_image',

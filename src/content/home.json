@@ -71,8 +71,10 @@
       "icon": "arrow-down"
     },
     "image": {
-      "src": "/images/jubril-arms.jpg",
-      "alt": "Jubril Osunlana, arms crossed, smiling"
+      "src": "/images/jubril-hero.webp",
+      "alt": "Jubril Osunlana smiling, wearing a white traditional outfit and a cap, standing outside a building",
+      "width": 809,
+      "height": 1080
     },
     "monogram": "JO"
   },

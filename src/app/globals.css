@@ -234,7 +234,9 @@ button { font: inherit; color: inherit; }
   border-left: 1px solid #ececec;
   overflow: hidden;
 }
-.hero__media img { object-fit: cover; object-position: 50% 10%; }
+.hero__media img { object-fit: cover; object-position: 50% 22%; }
+/* Photos drift slightly on scroll, so the image is taller than its frame to avoid empty edges */
+[data-parallax] img { top: -6% !important; bottom: auto !important; height: 112% !important; }
 
 /* "+" menu */
 .menu { position: relative; flex: none; z-index: 5; }
