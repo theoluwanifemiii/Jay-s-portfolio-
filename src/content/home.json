@@ -76,10 +76,10 @@
       "icon": "arrow-down"
     },
     "image": {
-      "src": "/images/jubril-hero-hq.webp",
+      "src": "/images/jubril-portrait.webp",
       "alt": "Jubril Osunlana smiling, wearing a white traditional outfit and a cap",
-      "width": 809,
-      "height": 1080
+      "width": 996,
+      "height": 1810
     },
     "monogram": "JO"
   },
@@ -410,8 +410,10 @@
     ],
     "text": "Growing toward product leadership. Open to Product Management roles in HealthTech, B2B SaaS and enterprise technology.",
     "image": {
-      "src": "/images/jubril-smile.jpg",
-      "alt": "Jubril Osunlana smiling"
+      "src": "/images/jubril-sofa.webp",
+      "alt": "Jubril Osunlana sitting cross-legged on a grey sofa, wearing a white shirt and jeans",
+      "width": 1080,
+      "height": 1459
     },
     "links": [
       {
