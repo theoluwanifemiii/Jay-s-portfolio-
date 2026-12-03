@@ -1,4 +1,5 @@
 import { Inter_Tight } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 import content from '@/content/home.json';
 import Preloader from '@/components/motion/Preloader';
 import PageTransition from '@/components/motion/PageTransition';
@@ -62,6 +63,7 @@ export default function RootLayout({ children }) {
       <body>
         <PageTransition>{children}</PageTransition>
         <Preloader lines={hero.nameLines} caption={content.ui.preloaderCaption} />
+        <Analytics />
       </body>
     </html>
   );
