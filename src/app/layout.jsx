@@ -36,13 +36,13 @@ export const metadata = {
     title: meta.title,
     description: meta.description,
     siteName: meta.name,
-    images: [{ url: hero.image.src, width: hero.image.width, height: hero.image.height, alt: hero.image.alt }],
+    images: [{ url: meta.ogImage.src, width: meta.ogImage.width, height: meta.ogImage.height, alt: hero.image.alt }],
   },
   twitter: {
     card: 'summary_large_image',
     title: meta.title,
     description: meta.description,
-    images: [hero.image.src],
+    images: [meta.ogImage.src],
   },
   icons: { icon: '/favicon.svg' },
 };

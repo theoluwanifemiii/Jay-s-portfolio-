@@ -19,6 +19,7 @@
   --color-dark-line: #333333;
   --color-tile-grey: #efefec;
   --color-image-placeholder: #f4f4f2;
+  --color-image-backdrop: #dfdfda;
 
   /* Type */
   --font-sans: var(--font-inter-tight), 'Inter Tight', system-ui, -apple-system, sans-serif;
@@ -230,11 +231,11 @@ button { font: inherit; color: inherit; }
 .hero__media {
   position: relative;
   min-height: 820px;
-  background: var(--color-image-placeholder);
+  background: var(--color-image-backdrop);
   border-left: 1px solid #ececec;
   overflow: hidden;
 }
-.hero__media img { object-fit: cover; object-position: 50% 22%; }
+.hero__media img { object-fit: cover; object-position: 50% 100%; }
 /* Photos drift slightly on scroll, so the image is taller than its frame to avoid empty edges */
 [data-parallax] img { top: -6% !important; bottom: auto !important; height: 112% !important; }
 

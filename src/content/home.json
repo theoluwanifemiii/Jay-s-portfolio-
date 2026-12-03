@@ -5,7 +5,12 @@
     "description": "Product Manager building practical digital products across HealthTech, B2B SaaS and enterprise platforms. Based in Nigeria, open to remote.",
     "email": "jubrilosunlana@gmail.com",
     "linkedin": "https://www.linkedin.com/in/jubril-osunlana/",
-    "location": "Nigeria · Open to remote"
+    "location": "Nigeria · Open to remote",
+    "ogImage": {
+      "src": "/images/og-preview.jpg",
+      "width": 1200,
+      "height": 630
+    }
   },
   "ui": {
     "skipLink": "Skip to content",
@@ -71,8 +76,8 @@
       "icon": "arrow-down"
     },
     "image": {
-      "src": "/images/jubril-hero.webp",
-      "alt": "Jubril Osunlana smiling, wearing a white traditional outfit and a cap, standing outside a building",
+      "src": "/images/jubril-hero-cutout.webp",
+      "alt": "Jubril Osunlana smiling, wearing a white traditional outfit and a cap",
       "width": 809,
       "height": 1080
     },
