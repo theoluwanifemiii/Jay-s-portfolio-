@@ -7,7 +7,7 @@
     "linkedin": "https://www.linkedin.com/in/jubril-osunlana/",
     "location": "Nigeria · Open to remote",
     "ogImage": {
-      "src": "/images/og-preview.jpg",
+      "src": "/images/og-studio.jpg",
       "width": 1200,
       "height": 630
     }
@@ -76,10 +76,10 @@
       "icon": "arrow-down"
     },
     "image": {
-      "src": "/images/jubril-hero-native.webp",
-      "alt": "Jubril Osunlana smiling, wearing a white traditional outfit and a cap",
-      "width": 1080,
-      "height": 1920
+      "src": "/images/jubril-studio.jpg",
+      "alt": "Jubril Osunlana in a white shirt and glasses, resting his chin on his hand",
+      "width": 1500,
+      "height": 2000
     },
     "monogram": "JO"
   },
@@ -410,10 +410,10 @@
     ],
     "text": "Growing toward product leadership. Open to Product Management roles in HealthTech, B2B SaaS and enterprise technology.",
     "image": {
-      "src": "/images/jubril-hero-native.webp",
-      "alt": "Jubril Osunlana smiling, wearing a white traditional outfit and a cap",
-      "width": 1080,
-      "height": 1920
+      "src": "/images/jubril-studio.jpg",
+      "alt": "Jubril Osunlana in a white shirt and glasses, resting his chin on his hand",
+      "width": 1500,
+      "height": 2000
     },
     "links": [
       {
